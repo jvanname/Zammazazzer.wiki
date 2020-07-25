@@ -3,9 +3,13 @@ In order to get people to understand the innerworkings of Hashspin and Zammazazz
 Test takers will be given a letter grade A,B,C,D,F. Let min denote the minimum prize for passing the Zammazazzer Scholarship Test. The following chart gives a correspondence between the letter grades and the prize amounts:
 
 A-5*min prize
+
 B-3*min prize
+
 C-2*min prize
+
 D-1*min prize
+
 F-no prize
 
 Please do not cheat on this test. If I catch too many people cheating, I will prematurely discontinue the online Zammazazzer Scholarship Test.
