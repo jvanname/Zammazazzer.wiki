@@ -1,0 +1,32 @@
+In order to get people to understand the innerworkings of Hashspin and Zammazazzer, we are offering a cryptocurrency prize (in CIRCs) for people who demonstrate a proficient understanding of Hashspin by passing the Zammazazzer Scholarship Test.
+
+Test takers will be given a letter grade A,B,C,D,F. Let min denote the minimum prize for passing the Zammazazzer Scholarship Test. The following chart gives a correspondence between the letter grades and the prize amounts:
+
+A-5*min prize
+B-3*min prize
+C-2*min prize
+D-1*min prize
+F-no prize
+
+Please do not cheat on this test. If I catch too many people cheating, I will prematurely discontinue the online Zammazazzer Scholarship Test.
+
+FAQ: 
+
+What is the purpose of the Zammazazzer Scholarship Test? The purpose of this test is to help gauge and improve the public's understanding of Zammazazzer.
+
+May I take the Zammazazzer Scholarship Test more than once? No.
+
+May I negotiate a higher grade than the one given? Since the Zammazazzer Scholarship Test is given for free, you may not negotiate for a grade higher than the grade you have received.
+
+How do I find out what questions you will ask for the Zammazazzer Scholarship Test? I do not post study guides for the Zammazazzer Scholarship Test.
+
+Will you be offering any help to prepare for the Zammazazzer Scholarship Test? No.
+
+Will there be math on this test? Yes.
+
+Do you give people F's? Yes.
+
+Are you a real professor? Yes.
+
+How difficult will this test be? We will try to make this test at an upper undergraduate university level.
+
