@@ -34,3 +34,16 @@ Are you a real professor? Yes.
 
 How difficult will this test be? We will try to make this test at an upper undergraduate university level.
 
+SAMPLE QUESTIONS:
+
+1. How many primitive polynomials are there of degree 3 over the field with 27 elements?
+
+2. What mining algorithm does Litecoin use?
+
+3. What is the probability that 7 Bitcoin blocks are found in a given 1 hour period of time?
+
+4. Give an example of a primitive polynomial over the field with 2 elements of degree 5.
+
+5. What is the value of Boltzmann's constant in Joules per Kelvin?
+
+6. How much energy does it take to erase and replace with zeroes 1000 bits of information at temperature 300 K?
