@@ -12,7 +12,7 @@ D-1*min prize
 
 F-no prize
 
-Please do not cheat on this test. If I catch too many people cheating, I will prematurely discontinue the online Zammazazzer Scholarship Test.
+Please do not cheat on this test. If the preponderance of evidence points towards too many cheaters, I will prematurely discontinue the online Zammazazzer Scholarship Test without warning.
 
 FAQ: 
 
