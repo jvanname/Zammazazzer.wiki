@@ -34,7 +34,7 @@ Are you a real professor? Yes.
 
 After I have taken the test, may I share the exam questions with others? Yes. In fact, you are encouraged to do so to help others prepare.
 
-How difficult will this test be? We will try to make this test at an upper undergraduate university level.
+How difficult will this test be? We will try to make this test at an upper undergraduate university level. However, the test may be a more difficult since I will not provide extensive resources to help you prepare for the test.
 
 How do I best help prepare for the CIRC scholarship test? Please read the Zammazazzer whitepaper. The sample questions listed below are representative of the content of the CIRC scholarship test. You should also contact people who have already taken the CIRC scholarship test to learn what questions have been on the test in the past.
 
