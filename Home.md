@@ -14,4 +14,4 @@ Zammazazzer will be a cryptocurrency very similar to Bitcoin, but instead of usi
 
 There is absolutely no good reason to use SHA-256 or any other mining problem instead of Hashspin unless you are a science denier.
 
-Please contact me at jvanname@mail.usf.edu if you have any comments or you would like to contribute.
+Please contact me at (circcash9192020@protonmail.com) (address updated) if you have any comments or you would like to contribute.
